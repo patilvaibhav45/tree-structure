@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AppTreeComponent } from './app-tree-component';
+import { TreeStructure } from './tree-structure';
 
-describe('AppTreeComponent', () => {
-  let component: AppTreeComponent;
-  let fixture: ComponentFixture<AppTreeComponent>;
+describe('TreeStructure', () => {
+  let component: TreeStructure;
+  let fixture: ComponentFixture<TreeStructure>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AppTreeComponent]
+      imports: [TreeStructure]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(AppTreeComponent);
+    fixture = TestBed.createComponent(TreeStructure);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

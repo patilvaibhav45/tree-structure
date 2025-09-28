@@ -1,0 +1,11 @@
+<!-- <p>tree-structure works!</p> -->
+
+<ul>
+<li>{{"- "+key}}
+    @for (item of getTreeChildren(key); track $index) {
+        @if (item.length >0) {
+           <app-tree-structure [tree]="this.tree" [key]="item"></app-tree-structure>
+        }
+    }
+    </li>
+</ul>
